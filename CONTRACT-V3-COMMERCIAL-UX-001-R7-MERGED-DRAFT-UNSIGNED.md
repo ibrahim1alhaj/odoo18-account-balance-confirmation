@@ -1,16 +1,16 @@
-﻿CONTRACT-V3-COMMERCIAL-UX-001
-R7 — DRAFT FOR OWNER SIGNATURE — UNSIGNED — NOT EFFECTIVE — SG-0 = BLOCKED — SG-1 = NOT OPEN
+CONTRACT-V3-COMMERCIAL-UX-001
+R7 — OWNER-SIGNED — 2026-12-21 — SG-0 EXECUTION DEVIATION, TEST MATRIX RECONCILIATION, AND EVIDENCE RATIFICATION — SG-0 = BLOCKED — SG-1 = NOT OPEN
 Project: account_balance_confirmation Initiative: V3.0 — Commercial UX & Storefront Polish Task ID: V3-COMMERCIAL-UX-001 Contract number: CONTRACT-V3-COMMERCIAL-UX-001 Baseline release — FROZEN: 18.0.2.0.0 Baseline archive: account_balance_confirmation-18.0.2.0.0.zip Baseline SHA-256: c01c21ebdb2c70f2ccd9ba7c75fafec661daf41557077f9ea250fb659e6e4c29 Target release: 18.0.3.0.0 Governing scope decision: ARCH-DECISION-V3-SCOPE-001 Contract approval decision: ARCH-DECISION-V3-CONTRACT-APPROVAL-001 — 2026-12-16 — conditional approval, single-pass review SG-0 amendment decision: ARCH-DECISION-V3-SG0-R4-001 — 2026-12-16 — issues R4; approval of the amendment only, not acceptance of SG-0 and not permission to open SG-1 SG-0 test-run amendment decision: ARCH-DECISION-V3-SG0-C5-002 — 2026-12-17 — accepts the C5 diagnosis and authorizes R5 for the SG-0 isolated test-run mode; approval of the amendment only, not acceptance of SG-0 and not permission to open SG-1 SG-0 reference-transition decision: ARCH-DECISION-V3-SG0-R5-CLARIFICATION-005 — 2026-12-19 — approves the R6 change in principle and the atomic transition mechanism; R6 approved and signed by the Owner on 2026-12-19, subject to Section 0.9 item 10; not acceptance of SG-0 and not permission to open SG-1 Governing constitution: AGENTS.md V2.1 (Chapters 3, 6, 10, 13) Contract author: Executive Manager Date of draft: 2026-12-15 Revision issued: R5 — 2026-12-17 — OWNER-SIGNED on 2026-12-17 Final authorized revision: R6 — 2026-12-19 — OWNER-SIGNED on 2026-12-19; R5 remains the prior Owner-signed revision Date of final authorized revision: 2026-12-19 Contract language: English only (AGENTS.md V2.1, Chapter 13.1) Canonical path from the Odoo root: custom-addons/account_balance_confirmation/docs/execute/CONTRACT-V3-COMMERCIAL-UX-001-AUTHORIZED.md
 
 0. Contract control
 Item
 Value
 Revision
-R7 — DRAFT FOR OWNER SIGNATURE — UNSIGNED — NOT EFFECTIVE
+R7 — OWNER-SIGNED — 2026-12-21
 Prior revision history
 R5 — 2026-12-17 — issued under ARCH-DECISION-V3-SG0-C5-002: C5 adds Section 0.8 and Section 9.1.5, the SG-0-only isolated two-process test-run mode for the 401 baseline run, with its pre-flight PDF asset check, its raw-run evidence logging, its binding limits and its success conditions. All R4 content not named in this item is unchanged (R4: C1 to C4 — V3-AC-06 keeps the two existing QWeb templates report_balance_confirmation and report_balance_ar with their identifiers, report actions and one unchanged data contract; A-08 permits visual structure and styling inside the A-04 report templates and the A-05 portal template only, with no new CSS/SCSS file for report or portal, no asset bundle and no assets key in __manifest__.py; the execution reference is the direct extraction of the approved V2 archive 18.0.2.0.0 with the fixed Section 4.1.2–4.1.4 fingerprints and the P1-F comparison rule; Section 9.1.4 authorizes report.url at http://127.0.0.1:<http-port> in new isolated test rules and a full five-group rerun of all 401 tests on the unmodified V2 extraction. R3 content not named there is unchanged: the seven mandatory corrections ARCH-R2-01 to ARCH-R2-07 and the verbatim Section 0.2 authorization text) C1 V3-AC-06 keeps the two existing QWeb templates report_balance_confirmation and report_balance_ar with their identifiers, report actions and one unchanged data contract; C2 A-08 permits visual structure and styling inside the A-04 report templates and the A-05 portal template only, with no new CSS/SCSS file for report or portal, no asset bundle and no assets key in __manifest__.py; C3 sets the execution reference to the direct extraction of the approved V2 archive 18.0.2.0.0 and fixes the Section 4.1.2–4.1.4 fingerprints and the P1-F comparison rule; C4 adds Section 9.1.4, a SG-0-only authorization for report.url at http://127.0.0.1:<http-port> in new isolated test rules and a full five-group rerun of all 401 tests on the unmodified V2 extraction. All R3 content not named in those four items is unchanged (R3: the seven mandatory corrections ARCH-R2-01 to ARCH-R2-07 and the verbatim Section 0.2 authorization text)
 Document status
-R7 — DRAFT FOR OWNER SIGNATURE — UNSIGNED — NOT EFFECTIVE — SG-0 = BLOCKED; SG-1 = NOT OPEN
+R7 — OWNER-SIGNED — 2026-12-21 — the single contract file. The Owner approved and signed the final R7 merged text on 2026-12-21; the SHA-256 of the signed R7 content is recorded by the Executive Manager in the delivery record of 2026-12-21, and the Owner's approval of this exact authorized copy is documented. R7 is authorized for SG-0 only, subject to R7 Section 7. SG-0 = BLOCKED; SG-1 = NOT OPEN.
 Prior document status (R6)
 R6 — OWNER-SIGNED — 2026-12-19 — the single contract file. The Owner approved and signed the final R6 text on 2026-12-19; the SHA-256 of the signed R6 content is recorded by the Executive Manager in the delivery record of 2026-12-19, and the Owner's approval of this exact authorized copy is documented. R6 is authorized for SG-0 only, subject to Section 0.9 item 10. SG-0 = BLOCKED; SG-1 = NOT OPEN.
 Authorized copy path
@@ -18,7 +18,7 @@ custom-addons/account_balance_confirmation/docs/execute/CONTRACT-V3-COMMERCIAL-U
 Number of authorized copies
 ONE. No second authorization document exists and no other file replaces this one
 Execution state
-NOT EFFECTIVE — R7 DRAFT FOR OWNER SIGNATURE — UNSIGNED
+EFFECTIVE FOR SG-0 — R7 SIGNED — 2026-12-21. SG-0 remains BLOCKED until the gate evidence is complete and the gate is accepted; SG-1 is NOT OPEN. No gate beyond SG-0 is open
 Prior execution state (R6)
 AUTHORIZED FOR SG-0 — R6 SIGNED — 2026-12-19. Verification resumes at SG-0 only, under Sections 9.1.4, 9.1.5 and 0.9. SG-0 remains BLOCKED until the gate evidence is complete and the gate is accepted; SG-1 is NOT OPEN. No gate beyond SG-0 is open
 Product acceptance
@@ -75,21 +75,21 @@ Issued the complete R6 contract, recorded the Owner signature declaration, compu
 2026-12-19
 AGENTS.md V2.2, Chapter 3 item 5 and Chapter 15 Article 5
 Architect — R7 amendment
-Presented R7 addendum text approved; exact merged contract approval remains pending
+ARCHITECTURAL REVIEW — R7 — approves the exact English R7 contractual amendment text (Sections 1 to 8) and authorizes issuing the complete R7 contract for Owner signature without re-submitting the amendment content; amendment approval only, not acceptance of SG-0 and not permission to open SG-1
 2026-12-20
 ARCHITECTURAL REVIEW — R7
 Owner — R7 signature
-PENDING — unsigned draft for Owner review; no Owner signature or approval of the exact merged contract is recorded
-2026-12-20
-Pending Owner signature of the exact merged contract
+The Owner approved and signed the final R7 revision of this contract (R7 — OWNER-SIGNED — 2026-12-21); the SHA-256 of the signed R7 content is recorded by the Executive Manager in the delivery record of 2026-12-21 and the Owner approved this exact authorized copy
+2026-12-21
+Written Owner declaration on 2026-12-21, in the chat record of the task, under ARCHITECTURAL REVIEW — R7
 Executive Manager — R7
-Issued the complete merged draft for Owner review; draft hashes are recorded in the delivery record
-2026-12-20
-AGENTS.md V2.2, Chapter 15 Article 5
+Issued the complete merged R7 contract, recorded the Owner signature declaration, and verified the SHA-256 checksums of the signed R7 content
+2026-12-21
+AGENTS.md V2.2, Chapter 3 item 5 and Chapter 15 Article 5
 Execution authorization status
-NOT EFFECTIVE — R7 DRAFT FOR OWNER SIGNATURE — UNSIGNED
-2026-12-20
-R7 Section 7; SG-0 remains BLOCKED until the gate evidence is complete and the gate is accepted
+EFFECTIVE FOR SG-0 — R7 SIGNED — 2026-12-21
+2026-12-21
+R7 Section 7 and ARCHITECTURAL REVIEW — R7; SG-0 remains BLOCKED until the gate evidence is complete and the gate is accepted
 Prior R6 execution authorization
 EFFECTIVE FOR SG-0 — R6 SIGNED — 2026-12-19
 2026-12-19
