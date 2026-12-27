@@ -1,15 +1,19 @@
 ﻿CONTRACT-V3-COMMERCIAL-UX-001
-R8 — OWNER-SIGNED — 2026-12-25 — N-21 G1 TEST FILE REGISTRATION — SG-2 EXECUTION = NOT AUTHORIZED
+R9 — OWNER-SIGNED — 2026-12-26 — SG-2 DEFERRED FINAL ACCEPTANCE — SG-3 PENDING INDEPENDENT EXECUTION DIRECTIVE
 Project: account_balance_confirmation Initiative: V3.0 — Commercial UX & Storefront Polish Task ID: V3-COMMERCIAL-UX-001 Contract number: CONTRACT-V3-COMMERCIAL-UX-001 Baseline release — FROZEN: 18.0.2.0.0 Baseline archive: account_balance_confirmation-18.0.2.0.0.zip Baseline SHA-256: c01c21ebdb2c70f2ccd9ba7c75fafec661daf41557077f9ea250fb659e6e4c29 Target release: 18.0.3.0.0 Governing scope decision: ARCH-DECISION-V3-SCOPE-001 Contract approval decision: ARCH-DECISION-V3-CONTRACT-APPROVAL-001 — 2026-12-16 — conditional approval, single-pass review SG-0 amendment decision: ARCH-DECISION-V3-SG0-R4-001 — 2026-12-16 — issues R4; approval of the amendment only, not acceptance of SG-0 and not permission to open SG-1 SG-0 test-run amendment decision: ARCH-DECISION-V3-SG0-C5-002 — 2026-12-17 — accepts the C5 diagnosis and authorizes R5 for the SG-0 isolated test-run mode; approval of the amendment only, not acceptance of SG-0 and not permission to open SG-1 SG-0 reference-transition decision: ARCH-DECISION-V3-SG0-R5-CLARIFICATION-005 — 2026-12-19 — approves the R6 change in principle and the atomic transition mechanism; R6 approved and signed by the Owner on 2026-12-19, subject to Section 0.9 item 10; not acceptance of SG-0 and not permission to open SG-1 Governing constitution: AGENTS.md V2.1 (Chapters 3, 6, 10, 13) Contract author: Executive Manager Date of draft: 2026-12-15 Revision issued: R5 — 2026-12-17 — OWNER-SIGNED on 2026-12-17 Final authorized revision: R6 — 2026-12-19 — OWNER-SIGNED on 2026-12-19; R5 remains the prior Owner-signed revision Date of final authorized revision: 2026-12-19 Contract language: English only (AGENTS.md V2.1, Chapter 13.1) Canonical path from the Odoo root: custom-addons/account_balance_confirmation/docs/execute/CONTRACT-V3-COMMERCIAL-UX-001-AUTHORIZED.md
 
 0. Contract control
 Item
 Value
 Revision
-R8 — OWNER-SIGNED — 2026-12-25
+R9 — OWNER-SIGNED — 2026-12-26
 Prior revision history
 R5 — 2026-12-17 — issued under ARCH-DECISION-V3-SG0-C5-002: C5 adds Section 0.8 and Section 9.1.5, the SG-0-only isolated two-process test-run mode for the 401 baseline run, with its pre-flight PDF asset check, its raw-run evidence logging, its binding limits and its success conditions. All R4 content not named in this item is unchanged (R4: C1 to C4 — V3-AC-06 keeps the two existing QWeb templates report_balance_confirmation and report_balance_ar with their identifiers, report actions and one unchanged data contract; A-08 permits visual structure and styling inside the A-04 report templates and the A-05 portal template only, with no new CSS/SCSS file for report or portal, no asset bundle and no assets key in __manifest__.py; the execution reference is the direct extraction of the approved V2 archive 18.0.2.0.0 with the fixed Section 4.1.2–4.1.4 fingerprints and the P1-F comparison rule; Section 9.1.4 authorizes report.url at http://127.0.0.1:<http-port> in new isolated test rules and a full five-group rerun of all 401 tests on the unmodified V2 extraction. R3 content not named there is unchanged: the seven mandatory corrections ARCH-R2-01 to ARCH-R2-07 and the verbatim Section 0.2 authorization text) C1 V3-AC-06 keeps the two existing QWeb templates report_balance_confirmation and report_balance_ar with their identifiers, report actions and one unchanged data contract; C2 A-08 permits visual structure and styling inside the A-04 report templates and the A-05 portal template only, with no new CSS/SCSS file for report or portal, no asset bundle and no assets key in __manifest__.py; C3 sets the execution reference to the direct extraction of the approved V2 archive 18.0.2.0.0 and fixes the Section 4.1.2–4.1.4 fingerprints and the P1-F comparison rule; C4 adds Section 9.1.4, a SG-0-only authorization for report.url at http://127.0.0.1:<http-port> in new isolated test rules and a full five-group rerun of all 401 tests on the unmodified V2 extraction. All R3 content not named in those four items is unchanged (R3: the seven mandatory corrections ARCH-R2-01 to ARCH-R2-07 and the verbatim Section 0.2 authorization text)
+R9 revision record
+R9 — OWNER-SIGNED — 2026-12-26 — implements ARCH-DECISION-V3-SG2-DEFERRED-CLOSURE-001 and ARCH-DECISION-V3-SG2-R9-CONDITIONAL-APPROVAL-001 in Sections 2.1, 2.1.2, 3, 9, 10.3, 12, 12.3 and 14, plus version and revision records. R8 and all prior records are preserved as historical records and prior status within this revision. SG-2 remains INCOMPLETE — FINAL ACCEPTANCE DEFERRED; SG-3 remains PENDING INDEPENDENT EXECUTION DIRECTIVE. R9 became effective after the Executive Manager issued the complete R9, the Architect approved the exact final text, the Owner signed that exact contract on 2026-12-26, and the canonical and delivered-file SHA-256 values were computed and recorded.
 Document status
+R9 — OWNER-SIGNED — 2026-12-26 — the single contract file. The Owner approved and signed the final R9 text on 2026-12-26 under ARCH-DECISION-V3-SG2-R9-CONDITIONAL-APPROVAL-001; the SHA-256 of the signed R9 content is recorded by the Executive Manager in the delivery record of 2026-12-26, and the Owner's approval of this exact authorized copy is documented. R9 is the sole authorized contract revision. R8 is preserved as a historical revision and prior status. SG-2 remains INCOMPLETE — FINAL ACCEPTANCE DEFERRED; SG-3 remains PENDING INDEPENDENT EXECUTION DIRECTIVE. No SG-3 execution is authorized by this revision.
+Prior document status (R8)
 R8 — OWNER-SIGNED — 2026-12-25 — the single contract file. The Owner approved and signed the final R8 text on 2026-12-25, including the architect-approved N-21 addition verbatim; the SHA-256 of the signed R8 content is recorded by the Executive Manager in the delivery record of 2026-12-25, and the Owner's approval of this exact authorized copy is documented. R8 is the sole authorized contract revision. This revision does not authorize SG-2 execution. SG-2 execution = NOT AUTHORIZED.
 Prior document status (R6)
 R6 — OWNER-SIGNED — 2026-12-19 — the single contract file. The Owner approved and signed the final R6 text on 2026-12-19; the SHA-256 of the signed R6 content is recorded by the Executive Manager in the delivery record of 2026-12-19, and the Owner's approval of this exact authorized copy is documented. R6 is authorized for SG-0 only, subject to Section 0.9 item 10. SG-0 = BLOCKED; SG-1 = NOT OPEN.
@@ -18,6 +22,8 @@ custom-addons/account_balance_confirmation/docs/execute/CONTRACT-V3-COMMERCIAL-U
 Number of authorized copies
 ONE. No second authorization document exists and no other file replaces this one
 Execution state
+R9 — OWNER-SIGNED — 2026-12-26 — sole authorized contract revision. SG-1 = CLOSED — ACCEPTED; SG-2 = INCOMPLETE — FINAL ACCEPTANCE DEFERRED; SG-3 = PENDING INDEPENDENT EXECUTION DIRECTIVE; SG-4 = NOT OPEN. Product Acceptance, Phase Closure, Commercial Release Readiness = NOT DECLARED.
+Prior execution state (R8)
 R8 — OWNER-SIGNED — 2026-12-25 — sole authorized contract revision. SG-2 = OPEN; SG-2 execution = NOT AUTHORIZED. SG-3 = NOT OPEN.
 Prior execution state (R6)
 AUTHORIZED FOR SG-0 — R6 SIGNED — 2026-12-19. Verification resumes at SG-0 only, under Sections 9.1.4, 9.1.5 and 0.9. SG-0 remains BLOCKED until the gate evidence is complete and the gate is accepted; SG-1 is NOT OPEN. No gate beyond SG-0 is open
@@ -97,6 +103,18 @@ Written Owner signature declaration in the chat record of the task, dated 2026-1
 Executive Manager — R8
 Issued the complete R8 contract with the exact N-21 addition, recorded the Owner signature declaration, and computed the SHA-256 of the signed content
 2026-12-25
+AGENTS.md V2.2, Chapter 3 item 5 and Chapter 15 Article 5
+Architect — R9 conditional approval
+CONDITIONAL ARCHITECTURAL APPROVAL — R9 CONTENT ACCEPTED — approves the R9 content and pre-approves only formal version, status, signature-date, and issuance-data updates without a second architectural review, provided the final text matches the approved R9 content verbatim and no other content, scope, or gate order is changed
+Not stated in the supplied architectural decision
+ARCH-DECISION-V3-SG2-R9-CONDITIONAL-APPROVAL-001
+Owner — R9 signature
+The Owner approved and signed the final R9 revision of this contract (R9 — OWNER-SIGNED — 2026-12-26), replaced the current authorized version with R9, and approved R8 as a preserved historical revision and prior status within R9
+2026-12-26
+Written Owner signature declaration in the chat record of the task, dated 2026-12-26
+Executive Manager — R9
+Issued the complete final R9 contract, recorded the Owner signature declaration and ARCH-DECISION-V3-SG2-R9-CONDITIONAL-APPROVAL-001, and computed the canonical and delivered-file SHA-256 values
+2026-12-26
 AGENTS.md V2.2, Chapter 3 item 5 and Chapter 15 Article 5
 Execution authorization status
 EFFECTIVE FOR SG-0 — R7 SIGNED — 2026-12-21
@@ -363,9 +381,9 @@ END OF R7 ARCHITECTURAL AMENDMENT
 1.6 Conflict declaration — required before Stage 2. The Executor must deliver a written statement of every conflict found between the current UX requirements and the V2 structure, with the file and line of each conflict. No conflict is silently resolved by the Executor. A conflict without a governing rule in this contract is a BLOCKED item and stops the stage.
 
 2. Detailed scope of the four packages
-2.1 UX-1 — Storefront & Brand Identity (priority P1)
-2.1.1 The page static/description/index.html is replaced in full by one bilingual page.
-2.1.2 The page contains, in both English and Arabic, the seven sections below, in this order:
+2.1 UX-1 — Storefront & Brand Identity (final acceptance deferred until after UX-2 and UX-3)
+2.1.1 The current SG-2 implementation of static/description/index.html is preserved as a temporary structural foundation. The final full replacement and completion of the bilingual storefront are deferred until after SG-3 (UX-2) and SG-4 (UX-3). No temporary corrective storefront implementation, destructive rebuild, or final commercial acceptance is authorized by this clause.
+2.1.2 The final page contains, in both English and Arabic, the seven sections below, in this order when the deferred UX-1 work is performed. Feature IDs, Disclosure IDs, Acceptance Criteria IDs, and other internal traceability identifiers shall remain in the internal contract, documentation, and acceptance evidence and shall not be rendered as customer-facing technical or audit codes. Hiding those identifiers shall not remove any function, Feature ID, Disclosure ID, or acceptance criterion.
 Order
 Section
 Mandatory content
@@ -374,7 +392,7 @@ Hero
 Product name, one-sentence value statement, primary action, version 18.0.3.0.0
 2
 Features grid
-One card per existing product capability, each card traceable to a feature ID in Section 11
+One card per existing product capability, with internal traceability to the feature ID in Section 11 preserved in internal documentation and acceptance evidence; no internal Feature ID is displayed to the customer
 3
 Workflow steps 1–4
 Four numbered steps describing the existing workflow from creation to confirmation
@@ -389,10 +407,11 @@ FAQ
 At least eight questions, each answered by an existing product behaviour
 7
 Known limitations disclosure
-LIM-A, L-2 / IDR-11, L-3, L-5, in the approved wording of Section 11
+The approved known-limitations content of Section 11, with LIM-A, L-2 / IDR-11, L-3 and L-5 and all other Disclosure IDs preserved in internal documentation and acceptance evidence; customer-facing content uses understandable commercial wording without displaying internal identifiers
 2.1.3 The page is self-contained. It loads no script, style, font or image from a network location.
 2.1.4 The module technical identity, the author metadata and the licence identity are not changed.
 2.1.5 No description file is added to the data key of __manifest__.py.
+2.1.6 Final UX-1 acceptance shall occur only after UX-2 and UX-3 and shall include customer-value, usability, and commercial review in addition to technical conformance. Live verification within Odoo and preservation of all internal traceability and acceptance evidence are mandatory.
 2.2 UX-2 — PDF & Portal Experience (priority P2)
 2.2.1 The two existing QWeb PDF report templates report_balance_confirmation and report_balance_ar are retained with their identifiers and their current report actions. Only their appearance is updated. Both templates share one data contract, with no change to fields, values or template-selection logic. Document language alone determines direction: the English document is LTR and the Arabic document is RTL, with mirrored margins and mirrored column order. Evidence is V3-T-PDF-01 and V3-T-PDF-02.
 2.2.2 The customer data block and the company approval block are separated into two visually distinct sections.
@@ -473,6 +492,7 @@ Every capture of Section 12 with path, version, viewport and checksum
 2.4.4 No known limitation is rewritten as resolved unless a technical change, a test and an independent ratification all exist for it. The disclosure set used by D-07 and D-08 is exactly the set of Section 11.1, and no document introduces a disclosure outside it.
 
 3. Files permitted for modification
+3.0 Deferred SG-2 boundary. SG-2 remains INCOMPLETE — FINAL ACCEPTANCE DEFERRED. Its current implementation is preserved as a temporary structural foundation. No temporary corrective storefront implementation, destructive rebuild, or final commercial acceptance is authorized. Following the closed SG-0 baseline, the revised gate sequence is SG-1 → SG-3 (UX-2) → SG-4 (UX-3) → Final SG-2 Acceptance (UX-1) → SG-5 (UX-4) → SG-6 (Regression & Release). The final UX-1 write-set and live evidence shall be completed only after UX-2 and UX-3. All files and boundaries in Sections 3.2 and 3.3 remain in force except as expressly stated in this Section 3.
 3.1 Rule of enumeration. A file that is not listed in Section 3.2 or Section 3.3 is not modified. A file that is listed is modified only inside the boundary stated for it.
 3.2 Existing files permitted for modification — exhaustive list
 ID
@@ -1098,7 +1118,7 @@ G1 Storefront, static and bilingual
 V3-T-SF-01 to 08
 8
 V3-AC-01 to 05
-SG-2, SG-6
+Initial SG-2 implementation; final SG-2 acceptance after SG-4; SG-6
 G2 PDF Arabic and English render
 V3-T-PDF-01 to 08
 8
@@ -1145,6 +1165,7 @@ SG-6
 9.2.4 The PDF text comparison — binding definition for V3-T-PDF-06. The test renders the same record twice: once with the baseline V2 code and once with the V3 code, using the same record identity, the same document language and the same currency and locale settings. It extracts the produced amount_in_words string from each render and compares the two strings. The result of that comparison is reported as one value of PASS or FAIL on its own. The visual comparison of the template is a separate test, V3-T-PDF-07, and its result is reported separately. A difference in HTML markup, CSS, spacing or page layout never changes the result of the text comparison, and is never reported as a difference of the produced text or of the accounting value. When the strings differ, the test reports the two strings and the first differing position.
 9.2.2 Each new test carries the ID in its name so the auditor can match the raw output to the criterion without interpretation.
 9.2.3 The V3 test set is delivered with the exact command used to run it and the raw output file. A summary count without the raw output is UNVERIFIED.
+9.2.5 Final SG-2 acceptance after SG-4 requires the original G1 tests and acceptance criteria to be revalidated against the final storefront, including live verification within Odoo and the required live screenshots and evidence register. Deferral does not waive any G1 test or acceptance criterion.
 9.3 Evidence required per test group
 For every group: the raw output log, the test count, the pass and fail counts, the test run identifier, the timestamp, the module version, the database name, and the commit or archive identity of the code under test.
 9.4 Independent audit recomputation
@@ -1167,7 +1188,7 @@ The Manager recomputes every count from the raw output. The Manager calculates t
 10.2.6 Both computed fields behave as in Section 6 after the upgrade, including the multi-company and the no-record cases.
 10.2.7 The upgrade evidence is delivered as one artefact that carries the before and the after table.
 10.3 Stage-Gated Execution — binding
-Execution is divided into seven closed sequential stages. The seven gates SG-0 to SG-6 are mandatory stop points for the Executor. At every gate the Executor delivers the gate artefact and stops. Working ahead is forbidden.
+Execution remains subject to mandatory gate stop points. Following the closed SG-0 baseline, the authorized sequence is SG-1 → SG-3 (UX-2) → SG-4 (UX-3) → Final SG-2 Acceptance (UX-1) → SG-5 (UX-4) → SG-6 (Regression & Release). SG-2 remains INCOMPLETE — FINAL ACCEPTANCE DEFERRED and its current implementation is preserved as a temporary structural foundation. No temporary corrective storefront implementation, destructive rebuild, or final commercial acceptance is authorized by this clause. At every gate the Executor delivers the gate artefact and stops. Working ahead is forbidden except for the controlled SG-3 opening expressly authorized by this Section 10.3.
 Gate authority — binding. The acceptance of a gate and the approval to move to the next internal gate are the authority of the Owner and the Executive Manager. The Architect is not the approval authority for an internal gate transition. The matter returns to the Architect in three cases only: an out-of-scope conflict under Section 1.6, a boundary change under Section 10.3.2, and the final closure decision after SG-6. This preserves the single-pass review and authorization sequence of AGENTS.md V2.1, Chapter 3.
 Gate
 Stage
@@ -1182,12 +1203,12 @@ Governance lock
 SG-0 accepted by the Owner / Executive Manager
 Change set of Section 1.5 with every new, modified and deleted file; the frozen register reconciled to the extracted baseline; no source file edited yet
 SG-2
-UX-1 Storefront
-SG-1 accepted by the Owner / Executive Manager
-New bilingual storefront; group G1 tests at 0/0/0; the storefront captures of Section 12
+UX-1 Storefront — DEFERRED FINAL ACCEPTANCE
+SG-1 accepted by the Owner / Executive Manager; initial implementation preserved as a temporary structural foundation; final acceptance deferred until after SG-4
+Final bilingual storefront; group G1 tests at 0/0/0; live Odoo storefront captures and evidence of Section 12 after UX-2 and UX-3; formal Owner / Executive Manager acceptance
 SG-3
 UX-2 PDF and Portal
-SG-2 accepted by the Owner / Executive Manager
+SG-1 accepted and closed; R9 effective authorization; Owner approval of the revised gate sequence; Executive Manager authorized SG-3 directive; applicable SG-3 scope, file boundaries, acceptance criteria, and evidence requirements satisfied
 Redesigned report and portal card; group G2 and G3 tests at 0/0/0; the 401 set rerun at 0/0/0; the PDF and portal captures
 SG-4
 UX-3 Accountant Experience
@@ -1195,7 +1216,7 @@ SG-3 accepted by the Owner / Executive Manager
 The action, the two fields, the five menus; groups G4, G5, G6 and G8 at 0/0/0; the 401 set rerun at 0/0/0; the permission and multi-company matrices
 SG-5
 UX-4 Documentation
-SG-4 accepted by the Owner / Executive Manager
+SG-4 accepted and final SG-2 acceptance recorded by the Owner / Executive Manager
 The five bilingual documents; group G7 tests at 0/0/0; the final capture register
 SG-6
 Regression and release
@@ -1203,10 +1224,11 @@ SG-5 accepted by the Owner / Executive Manager
 The 401 set at 0/0/0; the full V3 set at 0/0/0; clean install evidence; upgrade evidence; the V3 archive, manifest and package checksums; the double build; the single evidence bundle
 10.3.1 A gate artefact that is incomplete, or that carries a FAIL or a BLOCKED item, does not open the next stage.
 10.3.2 A stage that requires a change outside Section 3 is an out-of-scope conflict. It stops the stage and returns to the Architect with the exact request. The Executor does not widen a boundary.
-10.3.3 The version string is changed to 18.0.3.0.0 in the A-01 file only at SG-2, and the change set records it there.
+10.3.3 The version string is changed to 18.0.3.0.0 in the A-01 file only at the initial SG-2 implementation and is recorded in the change set. Deferral of final SG-2 acceptance does not authorize another version change or waive any requirement.
 10.3.4 Every gate acceptance by the Owner and the Executive Manager is recorded in writing with the gate ID, the date, and the identity of the accepted artefact, and that record is appended to the change set of N-08.
 10.3.5 The final closure of V3 after SG-6 is not an internal gate transition. It is the independent architectural closure decision of Section 14.3 and is outside the authority of the Owner acting alone in a chat message, of the Manager and of the Executor.
 
+10.3.6 R9 gate status. SG-1: CLOSED — ACCEPTED. SG-2: INCOMPLETE — FINAL ACCEPTANCE DEFERRED. SG-3: PENDING INDEPENDENT EXECUTION DIRECTIVE. SG-4: NOT OPEN. Product Acceptance, Phase Closure, Commercial Release Readiness: NOT DECLARED. Opening SG-3 does not constitute acceptance of SG-2 or authorize any deferred storefront implementation. R9 is Owner-signed on 2026-12-26 under ARCH-DECISION-V3-SG2-R9-CONDITIONAL-APPROVAL-001; no SG-3 execution directive is issued by this revision.
 11. Constraint and commercial disclosure register
 11.1 Required disclosures — verbatim, in both languages
 11.1.0 Single disclosure set — binding. The disclosure set of this section is the same set that D-07 and D-08 of Section 2.4.1 must carry, and the same set that the listing D-05 and D-06 must reference. There is one definition of the set, in this table. Section 2.4 refers to it and does not define a second one. A document that carries a disclosure outside this table, or that omits one row of it, is a FAIL at V3-T-DOC-04.
@@ -1246,6 +1268,7 @@ V2 product acceptance remains NOT DECLARED and this contract does not advance it
 12.1.4 Retouching is limited to cropping and to the removal of the browser chrome. No content is added or removed inside the captured area.
 12.1.5 Each capture is registered with: file path, screen under test, language, viewport width, module version, date, and SHA-256.
 12.1.6 A capture that does not match the final rendered interface at the final gate is removed or replaced before SG-6 closes.
+12.1.7 Final SG-2 acceptance is deferred until after SG-3 and SG-4. The final storefront layout, commercial copy, responsive presentation, live Odoo screenshots, and final UX-1 acceptance evidence shall be completed and rechecked after UX-2 and UX-3. Current SG-2 captures are preserved as temporary evidence and do not constitute final acceptance. Final evidence shall include live verification within the Odoo application and the required live screenshot register. Customer-facing content shall not display internal Feature IDs, Disclosure IDs, Acceptance Criteria IDs, test names, or audit terminology; those identifiers remain preserved in internal documentation and acceptance evidence.
 12.2 Required captures
 ID
 Screen
@@ -1295,6 +1318,8 @@ EN
 12.3 Evidence bundle
 One bundle at docs/output/V3-COMMERCIAL-UX-001/UNIFIED_EVIDENCE_BUNDLE_V3-COMMERCIAL-UX-001.md. It contains, in this order: the contract identity and its SHA-256; the Stage 1 inventory; the change set; the frozen register comparison; the test raw outputs with counts; the install evidence; the upgrade evidence with the before and after tables; the capture register; the claims table; the disclosure table; the open items with their status; and the NOT DECLARED statements.
 
+12.3.1 The bundle described above is the internal audit and acceptance evidence bundle. It remains linked to Feature IDs, Disclosure IDs, Acceptance Criteria IDs, and acceptance evidence and is excluded from the commercial delivery package.
+12.3.2 The commercial delivery package shall contain only customer-facing commercial artefacts and shall exclude internal audit records, contracts, gate records, governance documents, and internal test/audit evidence. No internal traceability identifier or acceptance criterion is waived or removed by this separation.
 13. V3 release freeze and fingerprint verification
 13.1 Build origin. The V3 tree is built from a fresh extraction of the V2 baseline archive whose SHA-256 equals c01c21ebdb2c70f2ccd9ba7c75fafec661daf41557077f9ea250fb659e6e4c29. Building from a working copy, a live database or an undocumented tree is forbidden.
 13.2 Baseline integrity proof. Before the first edit and again at SG-6: the archive SHA-256, the byte size 1,768,291, the entry count 75, the RELEASE_MANIFEST count 73/73, and the package SHA256SUMS count 27/27 are recomputed and reported. Any deviation is BLOCKED.
@@ -1306,7 +1331,7 @@ One bundle at docs/output/V3-COMMERCIAL-UX-001/UNIFIED_EVIDENCE_BUNDLE_V3-COMMER
 
 14. Delivery, audit and closure criteria
 14.1 Delivery
-14.1.1 The Executor delivers one evidence bundle per Section 12.3, one archive, one change set and one capture register. Nothing is delivered as several partial bundles.
+14.1.1 The Executor delivers one internal evidence bundle per Section 12.3, one archive, one change set and one capture register. The internal evidence bundle and governance/audit records are delivered only to the internal audit channel and are excluded from the commercial delivery package. Nothing is delivered as several partial bundles within the applicable package.
 14.1.2 The delivery message names the bundle path, the archive identity, the archive SHA-256, the test run identifiers and the open items.
 14.1.3 A delivery that omits an artefact is BLOCKED and is returned.
 14.2 Audit
@@ -1335,9 +1360,12 @@ The independent audit report is accepted
 CL-10
 The Owner ratifies the closure in a written decision
 14.3.1 This contract declares none of the ten conditions. It defines them. Closure is an independent architectural decision and is outside the authority of the Manager and of the Executor.
+14.3.2 Final SG-2 acceptance shall be reviewed and formally recorded by the Owner and Executive Manager after SG-4 and before SG-5. It shall include final Arabic and English commercial presentation, responsive layout and readability, removal of internal technical and audit terminology from customer-facing content, live verification within Odoo, required live screenshots and evidence register, preservation of internal traceability identifiers, and confirmation that the commercial delivery package excludes internal audit records and governance documents. SG-2 remains unaccepted until that formal record exists. Final V3 closure remains an independent architectural decision after SG-6 under Section 14.3.1.
 14.4 What remains NOT DECLARED after this contract
 
 V2 product acceptance NOT DECLARED. V3 product acceptance NOT DECLARED. V3 phase closure NOT DECLARED. V3 commercial release readiness NOT DECLARED. V3 final architectural closure NOT DECLARED. Execution authorization: ISSUED — conditional, EFFECTIVE FOR SG-0 ONLY — 2026-12-19; no gate beyond SG-0 is open. R4 was Owner-signed on 2026-12-16 and is superseded by R5. R5 was Owner-signed on 2026-12-17 and is superseded by R6 for the SG-0 extraction and reference-transition mechanism only. R6 is Owner-signed and in effect for SG-0 (2026-12-19; SHA-256 recorded in the delivery record of 2026-12-19); the execution authorization is EFFECTIVE FOR SG-0 — R6 SIGNED — 2026-12-19, under Sections 9.1.4, 9.1.5 and 0.9; SG-0 remains BLOCKED and SG-1 is not open until the gate evidence is complete and the gate is accepted per this contract. The historical records BAC/00120 to BAC/00122 remain UNVERIFIED / NOT LIVE-VERIFIED.
+
+14.4.1 R9 gate status is stated in Section 10.3.6. R9 was issued by the Executive Manager, approved by the Architect under ARCH-DECISION-V3-SG2-R9-CONDITIONAL-APPROVAL-001, and signed by the Owner on 2026-12-26; its canonical and delivered-file SHA-256 values are computed and recorded. SG-3 remains PENDING INDEPENDENT EXECUTION DIRECTIVE. No SG-3 execution is authorized by this revision.
 
 Annex A — Decisions taken under the Section 8 delegation, submitted for ratification
 Each row is a decision the Manager took because Section 4, 7 and 8 of ARCH-DECISION-V3-SCOPE-001 delegated it. Each row was ratified, or ratified with constraints, by ARCH-DECISION-V3-CONTRACT-APPROVAL-001 Section 2. None of these rows is an expansion of Frozen Core.
