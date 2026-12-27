@@ -1,17 +1,21 @@
 ﻿CONTRACT-V3-COMMERCIAL-UX-001
-R9 — OWNER-SIGNED — 2026-12-26 — SG-2 DEFERRED FINAL ACCEPTANCE — SG-3 PENDING INDEPENDENT EXECUTION DIRECTIVE
+R10 — OWNER-SIGNED — 2026-12-27 — SG-2 DEFERRED FINAL ACCEPTANCE — SG-3 PENDING INDEPENDENT EXECUTION DIRECTIVE
 Project: account_balance_confirmation Initiative: V3.0 — Commercial UX & Storefront Polish Task ID: V3-COMMERCIAL-UX-001 Contract number: CONTRACT-V3-COMMERCIAL-UX-001 Baseline release — FROZEN: 18.0.2.0.0 Baseline archive: account_balance_confirmation-18.0.2.0.0.zip Baseline SHA-256: c01c21ebdb2c70f2ccd9ba7c75fafec661daf41557077f9ea250fb659e6e4c29 Target release: 18.0.3.0.0 Governing scope decision: ARCH-DECISION-V3-SCOPE-001 Contract approval decision: ARCH-DECISION-V3-CONTRACT-APPROVAL-001 — 2026-12-16 — conditional approval, single-pass review SG-0 amendment decision: ARCH-DECISION-V3-SG0-R4-001 — 2026-12-16 — issues R4; approval of the amendment only, not acceptance of SG-0 and not permission to open SG-1 SG-0 test-run amendment decision: ARCH-DECISION-V3-SG0-C5-002 — 2026-12-17 — accepts the C5 diagnosis and authorizes R5 for the SG-0 isolated test-run mode; approval of the amendment only, not acceptance of SG-0 and not permission to open SG-1 SG-0 reference-transition decision: ARCH-DECISION-V3-SG0-R5-CLARIFICATION-005 — 2026-12-19 — approves the R6 change in principle and the atomic transition mechanism; R6 approved and signed by the Owner on 2026-12-19, subject to Section 0.9 item 10; not acceptance of SG-0 and not permission to open SG-1 Governing constitution: AGENTS.md V2.1 (Chapters 3, 6, 10, 13) Contract author: Executive Manager Date of draft: 2026-12-15 Revision issued: R5 — 2026-12-17 — OWNER-SIGNED on 2026-12-17 Final authorized revision: R6 — 2026-12-19 — OWNER-SIGNED on 2026-12-19; R5 remains the prior Owner-signed revision Date of final authorized revision: 2026-12-19 Contract language: English only (AGENTS.md V2.1, Chapter 13.1) Canonical path from the Odoo root: custom-addons/account_balance_confirmation/docs/execute/CONTRACT-V3-COMMERCIAL-UX-001-AUTHORIZED.md
 
 0. Contract control
 Item
 Value
 Revision
-R9 — OWNER-SIGNED — 2026-12-26
+R10 — OWNER-SIGNED — 2026-12-27
 Prior revision history
 R5 — 2026-12-17 — issued under ARCH-DECISION-V3-SG0-C5-002: C5 adds Section 0.8 and Section 9.1.5, the SG-0-only isolated two-process test-run mode for the 401 baseline run, with its pre-flight PDF asset check, its raw-run evidence logging, its binding limits and its success conditions. All R4 content not named in this item is unchanged (R4: C1 to C4 — V3-AC-06 keeps the two existing QWeb templates report_balance_confirmation and report_balance_ar with their identifiers, report actions and one unchanged data contract; A-08 permits visual structure and styling inside the A-04 report templates and the A-05 portal template only, with no new CSS/SCSS file for report or portal, no asset bundle and no assets key in __manifest__.py; the execution reference is the direct extraction of the approved V2 archive 18.0.2.0.0 with the fixed Section 4.1.2–4.1.4 fingerprints and the P1-F comparison rule; Section 9.1.4 authorizes report.url at http://127.0.0.1:<http-port> in new isolated test rules and a full five-group rerun of all 401 tests on the unmodified V2 extraction. R3 content not named there is unchanged: the seven mandatory corrections ARCH-R2-01 to ARCH-R2-07 and the verbatim Section 0.2 authorization text) C1 V3-AC-06 keeps the two existing QWeb templates report_balance_confirmation and report_balance_ar with their identifiers, report actions and one unchanged data contract; C2 A-08 permits visual structure and styling inside the A-04 report templates and the A-05 portal template only, with no new CSS/SCSS file for report or portal, no asset bundle and no assets key in __manifest__.py; C3 sets the execution reference to the direct extraction of the approved V2 archive 18.0.2.0.0 and fixes the Section 4.1.2–4.1.4 fingerprints and the P1-F comparison rule; C4 adds Section 9.1.4, a SG-0-only authorization for report.url at http://127.0.0.1:<http-port> in new isolated test rules and a full five-group rerun of all 401 tests on the unmodified V2 extraction. All R3 content not named in those four items is unchanged (R3: the seven mandatory corrections ARCH-R2-01 to ARCH-R2-07 and the verbatim Section 0.2 authorization text)
 R9 revision record
 R9 — OWNER-SIGNED — 2026-12-26 — implements ARCH-DECISION-V3-SG2-DEFERRED-CLOSURE-001 and ARCH-DECISION-V3-SG2-R9-CONDITIONAL-APPROVAL-001 in Sections 2.1, 2.1.2, 3, 9, 10.3, 12, 12.3 and 14, plus version and revision records. R8 and all prior records are preserved as historical records and prior status within this revision. SG-2 remains INCOMPLETE — FINAL ACCEPTANCE DEFERRED; SG-3 remains PENDING INDEPENDENT EXECUTION DIRECTIVE. R9 became effective after the Executive Manager issued the complete R9, the Architect approved the exact final text, the Owner signed that exact contract on 2026-12-26, and the canonical and delivered-file SHA-256 values were computed and recorded.
+R10 revision record
+R10 — OWNER-SIGNED — 2026-12-27 — implements the supplied R10 architectural decision, SHA-256 3200e8367a19221d9a70b50a508b973650521ffd11382935b0fde98c4df19f64, in Sections 3.3 and 3.3.2, plus version and revision records. R9 and all prior records are preserved as historical records and prior status within this revision. SG-2 remains INCOMPLETE — FINAL ACCEPTANCE DEFERRED; SG-3 remains PENDING INDEPENDENT EXECUTION DIRECTIVE. R10 became effective after the Executive Manager issued the complete R10, the Architect approved the R10 content under the supplied R10 architectural decision, the Owner signed that exact contract on 2026-12-27, and the canonical and delivered-file SHA-256 values were computed and recorded.
 Document status
+R10 — OWNER-SIGNED — 2026-12-27 — the single contract file. The Owner approved and signed the final R10 text on 2026-12-27 under the supplied R10 architectural decision (SHA-256 3200e8367a19221d9a70b50a508b973650521ffd11382935b0fde98c4df19f64); the SHA-256 of the signed R10 content is recorded by the Executive Manager in the delivery record of 2026-12-27, and the Owner's approval of this exact authorized copy is documented. R10 is the sole authorized contract revision. R9 is preserved as a historical revision and prior status. SG-2 remains INCOMPLETE — FINAL ACCEPTANCE DEFERRED; SG-3 remains PENDING INDEPENDENT EXECUTION DIRECTIVE. No SG-3 execution is authorized by this revision.
+Prior document status (R9)
 R9 — OWNER-SIGNED — 2026-12-26 — the single contract file. The Owner approved and signed the final R9 text on 2026-12-26 under ARCH-DECISION-V3-SG2-R9-CONDITIONAL-APPROVAL-001; the SHA-256 of the signed R9 content is recorded by the Executive Manager in the delivery record of 2026-12-26, and the Owner's approval of this exact authorized copy is documented. R9 is the sole authorized contract revision. R8 is preserved as a historical revision and prior status. SG-2 remains INCOMPLETE — FINAL ACCEPTANCE DEFERRED; SG-3 remains PENDING INDEPENDENT EXECUTION DIRECTIVE. No SG-3 execution is authorized by this revision.
 Prior document status (R8)
 R8 — OWNER-SIGNED — 2026-12-25 — the single contract file. The Owner approved and signed the final R8 text on 2026-12-25, including the architect-approved N-21 addition verbatim; the SHA-256 of the signed R8 content is recorded by the Executive Manager in the delivery record of 2026-12-25, and the Owner's approval of this exact authorized copy is documented. R8 is the sole authorized contract revision. This revision does not authorize SG-2 execution. SG-2 execution = NOT AUTHORIZED.
@@ -22,6 +26,8 @@ custom-addons/account_balance_confirmation/docs/execute/CONTRACT-V3-COMMERCIAL-U
 Number of authorized copies
 ONE. No second authorization document exists and no other file replaces this one
 Execution state
+R10 — OWNER-SIGNED — 2026-12-27 — sole authorized contract revision. SG-1 = CLOSED — ACCEPTED; SG-2 = INCOMPLETE — FINAL ACCEPTANCE DEFERRED; SG-3 = PENDING INDEPENDENT EXECUTION DIRECTIVE; SG-4 = NOT OPEN. Product Acceptance, Phase Closure, Commercial Release Readiness = NOT DECLARED.
+Prior execution state (R9)
 R9 — OWNER-SIGNED — 2026-12-26 — sole authorized contract revision. SG-1 = CLOSED — ACCEPTED; SG-2 = INCOMPLETE — FINAL ACCEPTANCE DEFERRED; SG-3 = PENDING INDEPENDENT EXECUTION DIRECTIVE; SG-4 = NOT OPEN. Product Acceptance, Phase Closure, Commercial Release Readiness = NOT DECLARED.
 Prior execution state (R8)
 R8 — OWNER-SIGNED — 2026-12-25 — sole authorized contract revision. SG-2 = OPEN; SG-2 execution = NOT AUTHORIZED. SG-3 = NOT OPEN.
@@ -115,6 +121,18 @@ Written Owner signature declaration in the chat record of the task, dated 2026-1
 Executive Manager — R9
 Issued the complete final R9 contract, recorded the Owner signature declaration and ARCH-DECISION-V3-SG2-R9-CONDITIONAL-APPROVAL-001, and computed the canonical and delivered-file SHA-256 values
 2026-12-26
+AGENTS.md V2.2, Chapter 3 item 5 and Chapter 15 Article 5
+Architect — R10 decision
+APPROVED WITH MODIFICATIONS — R10 — approves N-22 to N-25 and the alternative Section 3.3.2, subject to issuance, consistency verification, Owner signature, and hash recording; no execution is authorized by the decision itself
+Not stated in the supplied architectural decision
+Supplied R10 architectural decision, SHA-256 3200e8367a19221d9a70b50a508b973650521ffd11382935b0fde98c4df19f64
+Owner — R10 signature
+The Owner approved and signed the final R10 revision of this contract (R10 — OWNER-SIGNED — 2026-12-27), replaced the current authorized version with R10, and approved R9 as a preserved historical revision and prior status within R10
+2026-12-27
+Written Owner signature declaration in the chat record of the task, dated 2026-12-27
+Executive Manager — R10
+Issued the complete final R10 contract, recorded the Owner signature declaration and the supplied R10 architectural decision, and computed the canonical and delivered-file SHA-256 values
+2026-12-27
 AGENTS.md V2.2, Chapter 3 item 5 and Chapter 15 Article 5
 Execution authorization status
 EFFECTIVE FOR SG-0 — R7 SIGNED — 2026-12-21
@@ -665,7 +683,43 @@ Group G1
 Manifest: not registered. Import: yes, through A-03 tests/__init__.py
 Group G1, 8 tests — V3-T-SF-01 to V3-T-SF-08; each test mapped to its corresponding existing acceptance criterion V3-AC-01 to V3-AC-05
 Required
+N-22
+tests/test_v3_pdf_render.py
+Group G2
+Manifest: not registered. Import: yes, through A-03 tests/__init__.py
+Group G2, 8 tests — V3-T-PDF-01 to V3-T-PDF-08; covers V3-AC-06 to V3-AC-10
+Required
+N-23
+tests/test_v3_portal_ux.py
+Group G3
+Manifest: not registered. Import: yes, through A-03 tests/__init__.py
+Group G3, 6 tests — V3-T-PTL-01 to V3-T-PTL-06; covers V3-AC-11 to V3-AC-14
+Required
+N-24
+tests/test_v3_documentation.py
+Group G7
+Manifest: not registered. Import: yes, through A-03 tests/__init__.py
+Group G7, 6 tests — V3-T-DOC-01 to V3-T-DOC-06; covers V3-AC-24 to V3-AC-27
+Required
+N-25
+tests/test_v3_packaging.py
+Group G9
+Manifest: not registered. Import: yes, through A-03 tests/__init__.py
+Group G9, 6 tests — V3-T-PKG-01 to V3-T-PKG-06; covers V3-AC-33 to V3-AC-36
+Required
 3.3.1 Documentation registration statement. The D-01 to D-10 files are commercial documents. They are not loaded by Odoo, they are not registered in the data key of __manifest__.py, and they carry no import. Each of them carries a covering documentation test in group G7 and a recorded fingerprint in the change set. This statement is the per-file registration match required by ARCH-R2-07.
+3.3.2 Output and Evidence Files — Controlled Path-Based Exception
+Notwithstanding Section 3.1, evidence files, screenshots, captures, execution logs, audit reports, installation and upgrade artefacts, gate outputs, verification records, and delivery evidence created under an expressly declared contractual output directory do not require individual source-file or test-file rows in Section 3.3 solely because of their filenames.
+This exception applies only where all of the following conditions are satisfied:
+1. The applicable output directory is expressly declared in the governing contract.
+2. The exact expected file paths, or an expressly bounded and unambiguous path pattern, are declared in change set N-08 before the files are created.
+3. The applicable gate directive is approved by both the Owner and the Executive Manager before output generation.
+4. Each generated file is included in the applicable evidence inventory and integrity manifest.
+5. Required SHA-256 fingerprints, provenance, and verification records are preserved.
+6. The output remains within the declared directory and authorized gate scope.
+This exception does not apply to application source code, test definitions, test registration files, frozen components, contractual baselines, or any file that changes application behaviour or acceptance criteria. Such files remain exclusively governed by the exhaustive rows and change-control requirements of Sections 3.2 and 3.3.
+Files created before this revision shall not receive automatic retrospective authorization. Their exact paths, origin, purpose, and integrity shall be inventoried in N-08 and submitted for explicit architectural and Owner ratification before they are relied upon as contractually accepted evidence.
+No output-path declaration or evidence-file exception shall independently authorize implementation, execution, gate acceptance, phase closure, or commercial release.
 3.4 Files that are created outside the module tree — the V3 archive, its RELEASE_MANIFEST and its package SHA256SUMS. Their exact paths are declared in the Stage 1 inventory and are not inside the module source tree.
 3.4.1 The capture register docs/screenshots/capture-register.md and the approved captures are part of the 18.0.3.0.0 commercial release tree, as they were in V2. They are not created outside the module tree. The same files are copied unchanged into the output folder for delivery, and the two copies must be byte-identical, with the SHA-256 of each recorded in the evidence bundle.
 3.4.2 The documentation set D-01 to D-09 of Section 2.4.1 is stored inside the 18.0.3.0.0 commercial release tree at the exact paths of that table. Those paths are fixed here and are not left to the Stage 1 inventory.
@@ -1228,7 +1282,7 @@ The 401 set at 0/0/0; the full V3 set at 0/0/0; clean install evidence; upgrade 
 10.3.4 Every gate acceptance by the Owner and the Executive Manager is recorded in writing with the gate ID, the date, and the identity of the accepted artefact, and that record is appended to the change set of N-08.
 10.3.5 The final closure of V3 after SG-6 is not an internal gate transition. It is the independent architectural closure decision of Section 14.3 and is outside the authority of the Owner acting alone in a chat message, of the Manager and of the Executor.
 
-10.3.6 R9 gate status. SG-1: CLOSED — ACCEPTED. SG-2: INCOMPLETE — FINAL ACCEPTANCE DEFERRED. SG-3: PENDING INDEPENDENT EXECUTION DIRECTIVE. SG-4: NOT OPEN. Product Acceptance, Phase Closure, Commercial Release Readiness: NOT DECLARED. Opening SG-3 does not constitute acceptance of SG-2 or authorize any deferred storefront implementation. R9 is Owner-signed on 2026-12-26 under ARCH-DECISION-V3-SG2-R9-CONDITIONAL-APPROVAL-001; no SG-3 execution directive is issued by this revision.
+10.3.6 R10 gate status. SG-1: CLOSED — ACCEPTED. SG-2: INCOMPLETE — FINAL ACCEPTANCE DEFERRED. SG-3: PENDING INDEPENDENT EXECUTION DIRECTIVE. SG-4: NOT OPEN. Product Acceptance, Phase Closure, Commercial Release Readiness: NOT DECLARED. Opening SG-3 does not constitute acceptance of SG-2 or authorize any deferred storefront implementation. R10 is Owner-signed on 2026-12-27 under the supplied R10 architectural decision; no SG-3 execution directive is issued by this revision.
 11. Constraint and commercial disclosure register
 11.1 Required disclosures — verbatim, in both languages
 11.1.0 Single disclosure set — binding. The disclosure set of this section is the same set that D-07 and D-08 of Section 2.4.1 must carry, and the same set that the listing D-05 and D-06 must reference. There is one definition of the set, in this table. Section 2.4 refers to it and does not define a second one. A document that carries a disclosure outside this table, or that omits one row of it, is a FAIL at V3-T-DOC-04.
@@ -1365,7 +1419,7 @@ The Owner ratifies the closure in a written decision
 
 V2 product acceptance NOT DECLARED. V3 product acceptance NOT DECLARED. V3 phase closure NOT DECLARED. V3 commercial release readiness NOT DECLARED. V3 final architectural closure NOT DECLARED. Execution authorization: ISSUED — conditional, EFFECTIVE FOR SG-0 ONLY — 2026-12-19; no gate beyond SG-0 is open. R4 was Owner-signed on 2026-12-16 and is superseded by R5. R5 was Owner-signed on 2026-12-17 and is superseded by R6 for the SG-0 extraction and reference-transition mechanism only. R6 is Owner-signed and in effect for SG-0 (2026-12-19; SHA-256 recorded in the delivery record of 2026-12-19); the execution authorization is EFFECTIVE FOR SG-0 — R6 SIGNED — 2026-12-19, under Sections 9.1.4, 9.1.5 and 0.9; SG-0 remains BLOCKED and SG-1 is not open until the gate evidence is complete and the gate is accepted per this contract. The historical records BAC/00120 to BAC/00122 remain UNVERIFIED / NOT LIVE-VERIFIED.
 
-14.4.1 R9 gate status is stated in Section 10.3.6. R9 was issued by the Executive Manager, approved by the Architect under ARCH-DECISION-V3-SG2-R9-CONDITIONAL-APPROVAL-001, and signed by the Owner on 2026-12-26; its canonical and delivered-file SHA-256 values are computed and recorded. SG-3 remains PENDING INDEPENDENT EXECUTION DIRECTIVE. No SG-3 execution is authorized by this revision.
+14.4.1 R10 gate status is stated in Section 10.3.6. R10 was issued by the Executive Manager, approved by the Architect under the supplied R10 architectural decision, and signed by the Owner on 2026-12-27; its canonical and delivered-file SHA-256 values are computed and recorded. SG-3 remains PENDING INDEPENDENT EXECUTION DIRECTIVE. No SG-3 execution is authorized by this revision.
 
 Annex A — Decisions taken under the Section 8 delegation, submitted for ratification
 Each row is a decision the Manager took because Section 4, 7 and 8 of ARCH-DECISION-V3-SCOPE-001 delegated it. Each row was ratified, or ratified with constraints, by ARCH-DECISION-V3-CONTRACT-APPROVAL-001 Section 2. None of these rows is an expansion of Frozen Core.
