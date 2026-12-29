@@ -3,6 +3,7 @@
 **Draft document:** `SG3-UX2-PDF-PORTAL-CONTRACT-DRAFT.md`
 **Working reference:** SG3-UX2-PDF-PORTAL (draft label only; final contract ID and path are not assigned)
 **Status:** DRAFT — APPROVAL PRECONDITIONS OPEN; NOT AUTHORIZED FOR EXECUTION OR DELIVERY TO THE EXECUTOR
+**Revision:** REVIEW DRAFT 2 — READ-ONLY AUDIT INCORPORATED; STILL NOT AUTHORIZED
 **Project:** `account_balance_confirmation`
 **Target version:** `18.0.3.0.0`
 **Historical reference:** `CONTRACT-V3-COMMERCIAL-UX-001` — R10, preserved unchanged
@@ -36,6 +37,8 @@ This is a review draft of the independent SG-3 contract required by the central 
 | Approved V2 archive `account_balance_confirmation-18.0.2.0.0.zip` | Baseline identity and read-only comparison reference | SHA-256 `c01c21ebdb2c70f2ccd9ba7c75fafec661daf41557077f9ea250fb659e6e4c29`; not permission to modify V2 |
 | R7 raw security evidence | Corrected historical security matrix: 40 unique tests in five classes, with 0 failed, 0 errors and zero `SKIP:` events | Historical evidence only; final SG-3 regression references and counts require explicit review |
 
+The read-only discovery audit `SG3-UX2-PDF-PORTAL-READ-ONLY-AUDIT.md` records the verified archive fingerprints, candidate template paths, static prior-test inventory, raw historical regression evidence, and unresolved SQL caveat. It is review evidence only, not an accepted Stage 1 inventory or SG-3 execution evidence.
+
 R10 contains inherited historical wording such as `401` and `61` in regression references. This draft does not silently rewrite or rely on those wording as a current count. The final SG-3 contract must expressly reconcile the current regression matrix against the approved corrected evidence before approval.
 
 ## 3. Scope — UX-2 PDF & Portal
@@ -47,6 +50,10 @@ R10 contains inherited historical wording such as `401` and `61` in regression r
 - the associated SG-3 tests, evidence, and live verification required for UX-2.
 
 3.2 The work includes data ordering, visual hierarchy, readability, responsive presentation, clear confirmation versus dispute presentation, and preservation of the existing accounting and security behavior.
+
+3.2.1 The Owner's requested visual harmony for both the portal-home confirmations card and the confirmation-page summary card is recorded as a **proposed scope question only**. The Architect must decide whether A-05 includes `portal_confirmation.xml`, `portal_home.xml`, or both, after accepted Stage 1 inventory confirmation and confirmation that the change is visual-only and does not affect routes, tokens, permissions, the data contract, or Frozen Core. No portal-home edit is authorized by this draft.
+
+3.2.2 Company identity must use standard company data already in the system or a local asset expressly declared in the accepted Stage 1 inventory or N-08. No external asset, network resource, new field, or new data source is assumed. Read-only repository inspection cannot verify live company data; the authorized source remains to be confirmed before final approval.
 
 3.3 The functional acceptance scope is V3-AC-06 through V3-AC-14 as mapped in Section 7, together with the required regression and live UX layers. Visual and Business UX acceptance are additional requirements, not substitutes for functional tests.
 
@@ -85,8 +92,8 @@ R10 contains inherited historical wording such as `401` and `61` in regression r
 | ID | Exact path | Purpose | Change type | Scope | Test mapping | Manifest | Fingerprint | Frozen status |
 |---|---|---|---|---|---|---|---|---|
 | A-03 | `tests/__init__.py` | Append-only registration of the new V3 test modules | Modify | UX-2 only | G2 and G3 registration | Append-only import lines; no other line changed | Required before/after | Frozen except the authorized additive exception |
-| A-04 | **BLOCKED — Stage 1 inventory must enumerate the exact V2 QWeb report XML path(s)** | Visual markup/style for `report_balance_confirmation` and `report_balance_ar` | Modify only after path confirmation | UX-2 only | V3-T-PDF-01 to V3-T-PDF-08 | No new registration; existing template IDs/actions/data contract unchanged | Required | Frozen except confirmed A-04 visual change |
-| A-05 | **BLOCKED — Stage 1 inventory must enumerate the exact V2 portal summary-card XML path** | Layout/style of the balance-confirmation portal summary card | Modify only after path confirmation | UX-2 only | V3-T-PTL-01 to V3-T-PTL-06 | No new registration; no route/token/permission change | Required | Frozen except confirmed A-05 visual change |
+| A-04 | **BLOCKED — accepted Stage 1 inventory required; V2 archive candidates and hashes are recorded in `SG3-UX2-PDF-PORTAL-READ-ONLY-AUDIT.md` Section 3** | Visual markup/style for `report_balance_confirmation` and `report_balance_ar` | Modify only after path confirmation | UX-2 only | V3-T-PDF-01 to V3-T-PDF-08 | No new registration; existing template IDs/actions/data contract unchanged | Required | Frozen except confirmed A-04 visual change |
+| A-05 | **BLOCKED — accepted Stage 1 inventory and Architect boundary decision required; candidates are `portal_confirmation.xml` and `portal_home.xml`, not approved paths** | Layout/style of the confirmation-page summary card and, only if expressly approved, the portal-home confirmations card | Modify only after path and scope confirmation | UX-2 only | V3-T-PTL-01 to V3-T-PTL-06 | No new registration; no route/token/permission/data-contract change | Required | Frozen except confirmed A-05 visual change |
 | A-08 | N/A — no separate stylesheet file | Styling boundary inside confirmed A-04/A-05 only | No file change | UX-2 only | PDF and portal visual tests | No asset bundle, assets key, or new CSS/SCSS registration | N/A | Boundary only |
 | N-22 | `tests/test_v3_pdf_render.py` | Group G2 PDF render tests | Create; verify current existence before execution | UX-2 only | V3-T-PDF-01 to V3-T-PDF-08; V3-AC-06 to V3-AC-10 | Not registered; import through A-03 `tests/__init__.py` | Required | New test file; not Frozen Core |
 | N-23 | `tests/test_v3_portal_ux.py` | Group G3 portal UX tests | Create; verify current existence before execution | UX-2 only | V3-T-PTL-01 to V3-T-PTL-06; V3-AC-11 to V3-AC-14 | Not registered; import through A-03 `tests/__init__.py` | Required | New test file; not Frozen Core |
@@ -94,7 +101,7 @@ R10 contains inherited historical wording such as `401` and `61` in regression r
 | N-20 | `docs/screenshots/capture-register.md` — D-10 | Capture register for required live evidence | Modify only through approved evidence change control | UX-2 captures only | V3-T-DOC-01 and R10 capture audit | Not registered | Required | Controlled evidence register |
 | N-09 | `docs/output/V3-COMMERCIAL-UX-001/UNIFIED_EVIDENCE_BUNDLE_V3-COMMERCIAL-UX-001.md` | Internal SG-3 evidence bundle | Create or update only after authorization | UX-2 internal evidence | R10 Section 14.2 audit; no unit test applies | Not registered | Required | Internal audit evidence; excluded from commercial delivery |
 
-**Repository inspection candidates — not approved paths:** read-only inspection of the V2 archive found `account_balance_confirmation/report/account_balance_confirmation_report.xml` containing `report_balance_confirmation`, `account_balance_confirmation/report/account_balance_confirmation_report_ar.xml` containing `report_balance_ar`, `account_balance_confirmation/portal/templates/portal_confirmation.xml` containing portal confirmation card markup, and `account_balance_confirmation/portal/templates/portal_home.xml` containing the portal home balance-confirmation card. These are **unverified candidates only**. They are not represented as the Stage 1 inventory or as approved A-04/A-05 paths, and the summary-card mapping must be confirmed before use.
+**Repository inspection candidates — not approved paths:** read-only inspection of the V2 archive found `account_balance_confirmation/report/account_balance_confirmation_report.xml` containing `report_balance_confirmation`, `account_balance_confirmation/report/account_balance_confirmation_report_ar.xml` containing `report_balance_ar`, `account_balance_confirmation/portal/templates/portal_confirmation.xml` containing portal confirmation card markup, and `account_balance_confirmation/portal/templates/portal_home.xml` containing the portal home balance-confirmation card. Both portal XML files are registered in the V2 manifest `data` key, but that fact does not resolve the A-05 boundary. The audit records exact candidate paths and SHA-256 values. These are **unverified candidates only**, not the Stage 1 inventory or approved A-04/A-05 paths; the summary-card and portal-home mapping must be confirmed before use.
 
 No capture filename is listed or authorized here. C-03, C-04 and C-05 are evidence outputs governed by R10 Sections 3.3.2 and 12, and their exact paths or bounded patterns must be declared in N-08 before creation.
 
@@ -106,15 +113,15 @@ No capture filename is listed or authorized here. C-03, C-04 and C-05 are eviden
 |---|---|---|
 | V3-AC-06 | English PDF is LTR; Arabic PDF is RTL with mirrored margins and column order. Both existing QWeb template identifiers, current report actions, one data contract, and template-selection logic are retained. | V3-T-PDF-01, V3-T-PDF-02 |
 | V3-AC-07 | Customer data and company approval blocks are distinct in both languages, with no interleaved field. | V3-T-PDF-03 |
-| V3-AC-08 | Result is stated as `Matching` or `Not Matching` in text plus a visual marker; matching-suite behavior is unchanged from baseline. | V3-T-PDF-04 and the expressly confirmed matching regression set; the inherited numeric reference is **BLOCKED pending final reference review** |
+| V3-AC-08 | Result is stated as `Matching` or `Not Matching` in text plus a visual marker; matching-suite behavior is unchanged from baseline. | V3-T-PDF-04 and the prior regression reporting set; draft matrix is V1 95, Full 205, P3 15, P4 25, Security 40, with overlap/no arithmetic total. Formal adoption and historical SQL-caveat adjudication remain required |
 | V3-AC-09 | Signature and stamp areas are present and labelled in both languages; no full token appears anywhere in the PDF. | V3-T-PDF-05 |
 | V3-AC-10 | For the same record, language and currency settings, the V3 `amount_in_words` string equals the V2 string character-for-character; text and visual comparisons are reported separately. | V3-T-PDF-06 (text), V3-T-PDF-07 (visual), V3-T-PDF-08 (amount and currency) |
 | V3-AC-11 | Portal summary card presents reference, date, currency, balance and state with unchanged field meanings and no data-contract change. | V3-T-PTL-01 |
 | V3-AC-12 | `controllers/portal.py` matches its Stage 1 fingerprint and every portal route returns the same status code and response body as baseline for a fixed request set. | V3-T-PTL-02, V3-T-PTL-03; Stage 1 fingerprint/path confirmation is **BLOCKED** |
-| V3-AC-13 | Token verification and portal permissions are unchanged. | V3-T-PTL-04 and the confirmed security regression group; current reference/count is **BLOCKED pending final review**. R7 raw evidence reports 40 unique tests in five classes, not an arithmetic independent-test total |
-| V3-AC-14 | No horizontal overflow at 360, 768 and 1440 px; interactive targets are at least 44×44 px; text is readable in both languages. | V3-T-PTL-05, V3-T-PTL-06 |
+| V3-AC-13 | Token verification and portal permissions are unchanged. | V3-T-PTL-04 and the Security group of the prior regression reporting set: 40 unique class/method tests in five classes, with raw R7 evidence and zero `SKIP:` events; formal adoption remains required |
+| V3-AC-14 | No horizontal overflow at 360, 768, 1024 and 1440 px; interactive targets are at least 44×44 px; text is readable in both languages. | V3-T-PTL-05, V3-T-PTL-06; the 1024 px breakpoint aligns with R10 Section 5.6 and remains subject to Architect review |
 
-7.2 The final contract must identify the exact current regression set and counts. It must not silently carry forward inherited `401`/`61` wording, and it must not present the R7 security count as a sum of overlapping reporting groups.
+7.2 The draft now identifies the corrected current reporting matrix as V1 `95`, Full `205`, P3 `15`, P4 `25`, and Security `40`, with overlapping groups and no arithmetic independent-test total. Historical `401`/`61` wording remains historical and is not silently reused. Formal architectural/Owner adoption is still required. The audit also preserves the R6 Full/P4 SQL `ERROR` caveat; historical runner summaries are not SG-3 PASS evidence.
 
 ## 8. Visual & Commercial Acceptance Matrix
 
@@ -149,8 +156,8 @@ Acceptance requires all three layers: **Functional**, **Visual**, and **Business
 | Portal Confirm | G3 — `tests/test_v3_portal_ux.py` (N-23) | Review and confirm balance; correct state, data and effect; R10 G3 minimum 6 tests, V3-T-PTL-01 to V3-T-PTL-06 | Path/count from R10; detailed subgroup mapping **BLOCKED pending final test inventory** |
 | Portal Dispute | G3 — `tests/test_v3_portal_ux.py` (N-23) | Enter amount and reason; dispute saved without changing frozen balance | Same limitation |
 | Portal Responsive | G3 — `tests/test_v3_portal_ux.py` (N-23) | Desktop/mobile reading and interaction | Same limitation |
-| Portal Security | G3 — `tests/test_v3_portal_ux.py` (N-23), plus the confirmed security regression group | Partner/state access; no leakage or permission bypass | Security regression path/count **BLOCKED pending reference review** |
-| Regression | Exact prior test paths and current counts are not established by this draft | Frozen accounting and security functions must not regress | **BLOCKED — Stage 1/R10 reference review required; no default count** |
+| Portal Security | G3 — `tests/test_v3_portal_ux.py` (N-23), plus the Security group of the prior regression reporting set | Partner/state access; no leakage or permission bypass; Security draft count 40 unique tests in five classes | Exact SG-3 command and formal regression adoption **BLOCKED pending final review** |
+| Regression | Fourteen V2 archive prior-test module candidates and static counts are listed in `SG3-UX2-PDF-PORTAL-READ-ONLY-AUDIT.md` Section 5; accepted Stage 1 confirmation is still required | Frozen accounting and security functions must not regress; draft reporting matrix V1 95, Full 205, P3 15, P4 25, Security 40 | **BLOCKED — Stage 1 confirmation, SQL-caveat adjudication, and exact SG-3 commands required; no arithmetic total** |
 | Live UX | No unit-test path; live Odoo plan and C-03/C-04/C-05 evidence | Commercial usability proven inside Odoo | Environment, data and captures **BLOCKED until separately authorized** |
 
 9.2 R10 group-level minima are G2 = 8 and G3 = 6. No per-subgroup count is inferred. The existence of N-22/N-23 rows is not proof that the test files exist, are registered, or pass.
@@ -189,6 +196,8 @@ Every capture must be registered with file path, screen, language, viewport widt
 
 11.5 Internal audit and governance records are delivered only through the internal audit channel and are excluded from the commercial delivery package. Commercial delivery contains only customer-facing commercial artefacts.
 
+11.6 `SG3-UX2-PDF-PORTAL-READ-ONLY-AUDIT.md` is internal review evidence only. It is not an accepted Stage 1 inventory, N-08 declaration, or new execution result. Historical command artefacts containing credential material are not reproduced; any later authorized command record must use secret-redaction controls and remain within the approved isolated environment.
+
 ## 12. Independent Audit & Acceptance
 
 12.1 The auditor must independently inspect raw evidence and recompute counts. The Executor's summary does not override raw evidence. Missing or irreconcilable evidence remains `BLOCKED` or `UNVERIFIED`.
@@ -212,7 +221,7 @@ Every capture must be registered with file path, screen, language, viewport widt
 | Item | Current status in this draft |
 |---|---|
 | R10 | Preserved unchanged as historical reference |
-| Modular gate contracts | Approved architecturally in principle |
+| Modular gate contracts | Approved architecturally in principle; Owner structural approval recorded, Executive Manager issuance pending |
 | SG-1 | `CLOSED — ACCEPTED` |
 | SG-2 | `INCOMPLETE — FINAL ACCEPTANCE DEFERRED` |
 | SG-3 | Independent contract draft; approval preconditions open; execution `BLOCKED` |
@@ -224,12 +233,13 @@ Every capture must be registered with file path, screen, language, viewport widt
 
 14.1 Open preconditions before final SG-3 approval/execution are:
 
-1. supply or confirm the Stage 1 inventory and exact A-04/A-05 paths, including the portal summary-card mapping and the `controllers/portal.py` fingerprint reference;
-2. reconcile all inherited regression references and counts, including the historical `401`/`61` wording versus the corrected R7 raw security evidence, without rewriting history;
-3. supply the actual N-22/N-23 test implementations, detailed group mapping, exact run commands, and raw-output paths;
-4. declare exact SG-3 output/capture paths or bounded patterns in N-08 before creation and obtain the required Owner/Executive Manager directive;
-5. authorize any required company identity/branding asset source explicitly; no logo, contact source, or other asset is assumed; and
-6. complete Architect final text/file-boundary review, Owner signature of the matching version, SHA-256 recording, preservation of the signed copy, and a specific Executive Manager SG-3 directive.
+1. The Executive Manager must issue the final central architectural decision; Owner approval of the structural reference is not represented as Executive Manager issuance;
+2. supply or confirm the accepted Stage 1 inventory and exact A-04/A-05 paths, including the Architect's decision on `portal_confirmation.xml`, `portal_home.xml`, or both, and the `controllers/portal.py` fingerprint reference;
+3. formally adopt the corrected Security 40/overlapping-group matrix and adjudicate the historical Full/P4 SQL `ERROR` caveat without rewriting history;
+4. supply the actual N-22/N-23 test implementations, detailed group mapping, exact run commands, and raw-output paths;
+5. declare exact SG-3 output/capture paths or bounded patterns in N-08 before creation and obtain the required Owner/Executive Manager directive;
+6. confirm the authorized existing company identity/asset source without external assumptions; and
+7. complete Architect final text/file-boundary review, Owner signature of the matching version, SHA-256 recording, preservation of the signed copy, and a specific Executive Manager SG-3 directive.
 
 14.2 Gate closure requires the authorized execution, complete raw evidence, independent audit, and formal acceptance after those preconditions. This draft neither issues nor implies an SG-3 execution directive.
 
@@ -239,8 +249,8 @@ The final Executive Manager package must attach or expressly cross-reference the
 
 | Required attachment | Draft location / remaining action |
 |---|---|
-| Feature ID / Disclosure ID / Acceptance Criteria mapping | Section 7 maps V3-AC-06 to V3-AC-14; Feature/Disclosure IDs were not supplied and must be mapped from governing records without invention |
-| Execution, test and evidence file inventory | Sections 6, 9 and 11; Stage 1 inventory and final inventory remain required |
+| Feature ID / Disclosure ID / Acceptance Criteria mapping | Section 7 maps V3-AC-06 to V3-AC-14; the read-only audit Section 8 preserves the available Disclosure IDs and records that a complete Feature ID mapping remains `UNVERIFIED` and must be populated without invention |
+| Execution, test and evidence file inventory | Sections 6, 9 and 11 plus the read-only audit Sections 3–7; accepted Stage 1 inventory and final inventory remain required |
 | Actual tests and run commands | Section 9; commands and detailed test inventory remain **BLOCKED** |
 | Arabic and English PDF standard | Sections 3 and 8; final approved standard must be attached or linked |
 | Desktop and mobile Portal standard | Sections 3 and 8; final approved standard must be attached or linked |
