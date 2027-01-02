@@ -2,6 +2,7 @@
 ## SG-3 UX-2 PDF & Portal — Independent Contract
 
 **Status:** DRAFT FOR ARCHITECT REVIEW — NOT ISSUED — EXECUTION NOT AUTHORIZED
+**Revision:** REVIEW DRAFT 2 — FIVE ARCHITECTURAL NOTES INCORPORATED; STILL NOT AUTHORIZED
 **Contract identifier:** CONTRACT-SG3-UX2-PDF-PORTAL-001
 **Project:** `account_balance_confirmation`
 **Target version:** `18.0.3.0.0`
@@ -50,7 +51,9 @@ This document is a complete review draft prepared for Architect review. It is no
 
 3.2 `portal_home.xml` is expressly excluded from SG-3. No modification to `account_balance_confirmation/portal/templates/portal_home.xml` is authorized, including visual harmony with the confirmation card.
 
-3.3 Company identity in the PDF header and footer must use standard fields already available on Odoo `res.company`, or a local asset expressly declared in the accepted Stage 1 inventory or N-08. No external asset, network resource, new field or new data source is assumed. Actual company values must be read and recorded during authorized execution; they are not invented in this contract.
+3.2.1 The A-05 change is limited to HTML/QWeb markup, CSS and visual presentation inside `account_balance_confirmation/portal/templates/portal_confirmation.xml`. It does not authorize or imply any change to routes, HTTP status codes, response bodies, token verification or lifecycle, partner permissions, record rules, controller behavior, or the shared data contract. Those invariants are verified independently by V3-T-PTL-02, V3-T-PTL-03 and V3-T-PTL-04 and the Security regression group.
+
+3.3 Company identity in the PDF header and footer must use the standard Odoo `res.company` fields `name`, `logo`, `street`, `city`, `country_id`, `vat`, `company_registry`, `phone`, and `email`, where present on the target record, or a local asset expressly declared in the accepted Stage 1 inventory or N-08. An empty or unavailable field is omitted without assuming, inferring, or inserting a placeholder value. No external asset, network resource, new field or new data source is assumed. Actual company values and the empty-field disposition must be read and recorded during authorized execution in `docs/output/V3-COMMERCIAL-UX-001/SG-3/SG3_COMPANY_IDENTITY_RECORD.md`; they are not invented in this contract.
 
 3.4 The work includes data ordering, visual hierarchy, readability, responsive presentation, clear confirmation versus dispute presentation, and preservation of existing accounting and security behavior.
 
@@ -75,7 +78,7 @@ This document is a complete review draft prepared for Architect review. It is no
 | A-03 | `tests/__init__.py` | `752f3f60282a4b83cb4a57885a99eaba8c63303e98f9803d83a7617b44f1a038` | Append-only import lines only |
 | A-04 EN | `account_balance_confirmation/report/account_balance_confirmation_report.xml` | `0cfbb23b3892fa5ef5ff7494608ee930def1506bc724943bab3f3df44cd38aec` | Markup/style only; template ID, action and data contract unchanged |
 | A-04 AR | `account_balance_confirmation/report/account_balance_confirmation_report_ar.xml` | `5fe31875cf23ed50a84f6392e535a54d0094eb6f769a77e2a58440f1bf03c064` | Markup/style only; template ID, action and data contract unchanged |
-| A-05 | `account_balance_confirmation/portal/templates/portal_confirmation.xml` | `129cdfcc383bb51fc8d45f5210ef2511797aa5f6ff8ce662fab5c05e75a4e1f4` | Layout/style only; no route, token, permission or data-contract change |
+| A-05 | `account_balance_confirmation/portal/templates/portal_confirmation.xml` | `129cdfcc383bb51fc8d45f5210ef2511797aa5f6ff8ce662fab5c05e75a4e1f4` | HTML/QWeb markup, CSS and visual presentation only; routes, HTTP status codes, response bodies, tokens, permissions, controller behavior and data contract unchanged |
 | Read-only controller | `account_balance_confirmation/controllers/portal.py` | `fa6a45e2f44b21c3e916e42816a1b376724ba8eebe90d7bb2e2a387ebacb2d37` | Must remain unchanged |
 | Excluded portal home | `account_balance_confirmation/portal/templates/portal_home.xml` | `a21a9cfa21edd5ade013209dc7db920c4deabff0a0318dfb08887e0e8559a17c` | Outside SG-3; must remain unchanged |
 | Security baseline | `account_balance_confirmation/security/ir.model.access.csv` | `631a1137f25abfea838f6d19928c669614bbf3187769c6a0279bc927c78fe86f` | Must remain unchanged |
@@ -92,10 +95,10 @@ This document is a complete review draft prepared for Architect review. It is no
 
 | ID | Exact path | Purpose | Change type | Scope | Test mapping | Manifest | Fingerprint | Frozen status |
 |---|---|---|---|---|---|---|---|---|
-| A-03 | `tests/__init__.py` | Append-only registration of N-22 and N-23 | Modify | UX-2 only | G2 and G3 registration | Append-only import lines; no other line changed | Before hash in Section 5; after hash required | Frozen except authorized additive exception |
+| A-03 | `tests/__init__.py` | Append-only registration of N-22 and N-23 through import lines only | Modify | UX-2 only | G2 and G3 registration | Append-only import lines for N-22/N-23 only; no other line changed, removed, reordered, or registered | Before hash in Section 5; after hash required | Frozen except authorized additive exception |
 | A-04 EN | `account_balance_confirmation/report/account_balance_confirmation_report.xml` | English PDF visual markup/style | Modify only after final contract approval | UX-2 only | V3-T-PDF-01 to V3-T-PDF-08 | Existing registration; no new data key | Before hash in Section 5; after hash required | Frozen except confirmed A-04 visual change |
 | A-04 AR | `account_balance_confirmation/report/account_balance_confirmation_report_ar.xml` | Arabic PDF visual markup/style | Modify only after final contract approval | UX-2 only | V3-T-PDF-01 to V3-T-PDF-08 | Existing registration; no new data key | Before hash in Section 5; after hash required | Frozen except confirmed A-04 visual change |
-| A-05 | `account_balance_confirmation/portal/templates/portal_confirmation.xml` | Portal confirmation page and summary-card layout/style | Modify only after final contract approval | UX-2 only | V3-T-PTL-01 to V3-T-PTL-06 | Existing registration; no route/token/permission/data-contract change | Before hash in Section 5; after hash required | Frozen except confirmed A-05 visual change |
+| A-05 | `account_balance_confirmation/portal/templates/portal_confirmation.xml` | Portal confirmation page and summary-card HTML/QWeb markup, CSS and visual presentation | Modify only after final contract approval | UX-2 only | V3-T-PTL-01 to V3-T-PTL-06 | Existing registration; no route, status-code, response-body, token, permission, controller or data-contract change | Before hash in Section 5; after hash required | Frozen except confirmed A-05 visual change |
 | A-08 | N/A — no separate stylesheet file | Styling boundary inside confirmed A-04/A-05 only | No file change | UX-2 only | PDF and portal visual tests | No asset bundle, assets key or new CSS/SCSS registration | N/A | Boundary only |
 | N-22 | `tests/test_v3_pdf_render.py` | Group G2 PDF render tests | Create after authorization; verify current existence first | UX-2 only | V3-T-PDF-01 to V3-T-PDF-08; V3-AC-06 to V3-AC-10 | Not registered; import through A-03 | Required at creation | New test file; not Frozen Core |
 | N-23 | `tests/test_v3_portal_ux.py` | Group G3 portal UX tests | Create after authorization; verify current existence first | UX-2 only | V3-T-PTL-01 to V3-T-PTL-06; V3-AC-11 to V3-AC-14 | Not registered; import through A-03 | Required at creation | New test file; not Frozen Core |
@@ -115,7 +118,7 @@ No change is authorized to `account_balance_confirmation/portal/templates/portal
 | V3-AC-07 | Customer data and company approval blocks are distinct in both languages, with no interleaved field. | V3-T-PDF-03 |
 | V3-AC-08 | Result is stated as `Matching` or `Not Matching` in text plus a visual marker; matching-suite behavior is unchanged from baseline. | V3-T-PDF-04 and the prior regression reporting set; historical SQL caveat remains separately disclosed |
 | V3-AC-09 | Signature and stamp areas are present and labelled in both languages; no full token appears anywhere in the PDF. | V3-T-PDF-05 |
-| V3-AC-10 | For the same record, language and currency settings, the V3 `amount_in_words` string equals the V2 string character-for-character; text and visual comparisons are reported separately. | V3-T-PDF-06 (text), V3-T-PDF-07 (visual), V3-T-PDF-08 (amount and currency) |
+| V3-AC-10 | For the same record, language and currency settings, the V3 `amount_in_words` string equals the V2 string character-for-character; content/data/direction stability and intended visual improvements are reviewed separately. | V3-T-PDF-06 (text), V3-T-PDF-07 (content/data/direction stability and visual-improvement documentation), V3-T-PDF-08 (amount and currency) |
 | V3-AC-11 | Portal summary card presents reference, date, currency, balance and state with unchanged field meanings and no data-contract change. | V3-T-PTL-01 |
 | V3-AC-12 | `controllers/portal.py` matches its Stage 1 fingerprint and every portal route returns the same status code and response body as baseline for a fixed request set. | V3-T-PTL-02, V3-T-PTL-03; live re-verification required |
 | V3-AC-13 | Token verification and portal permissions are unchanged. Security regression evidence is independent of visual tests. | V3-T-PTL-04 and the Security group of the prior regression reporting set; new SG-3 raw evidence required |
@@ -133,7 +136,7 @@ No change is authorized to `account_balance_confirmation/portal/templates/portal
 | Delivery purity | Internal audit files, contracts and logs are excluded from the customer commercial archive. | Commercial versus internal delivery inventory |
 | Business vision | Acceptance requires perceptible visual and functional quality, not only technical test passage. | Business UX review by the authorized reviewer |
 | Financial document quality | PDF looks like a trustworthy business document, not a technical printout or test screen. | EN/AR PDF inspection and C-03/C-04 captures |
-| PDF identity | Clear company and counterparty identity, report date, balance and currency; company header/footer use authorized `res.company` data or declared local assets. | EN/AR PDF inspection and company-source record |
+| PDF identity | Clear company and counterparty identity, report date, balance and currency; header/footer use the Section 3.3 `res.company` fields and omit empty values without inference. | EN/AR PDF inspection and company-source record |
 | PDF hierarchy | Balance to confirm is visually distinct; accounting, signature and acknowledgment order is logical. | EN/AR PDF inspection |
 | PDF language/layout | Arabic RTL has no overlap, incorrect mirroring, number reversal or clipping; EN/AR structure is consistent with language-specific behavior; spacing, typography, margins and tables are balanced. | A4 PDF review at the tested version |
 | PDF content purity | No internal technical elements or unnecessary data are shown; signature and stamp areas are usable. | EN/AR content inspection |
@@ -153,6 +156,8 @@ No change is authorized to `account_balance_confirmation/portal/templates/portal
 
 9.2 Appendix A defines the required specification and expected result for each test. These are **planned implementations for the Executor after signature and directive**, not existing tests, executed tests or passing results.
 
+9.2.1 The V3-T-PDF-07 definition above is a **proposed correction for Architect review**: it measures content, data and direction stability and overlap with documented intended visual improvements, rather than requiring visual identity with V2. Because this changes an acceptance-test definition, it is not effective until the Architect approves the final text.
+
 9.3 The corrected historical reporting matrix is V1 `95`, Full `205`, P3 `15`, P4 `25`, Security `40`. The groups may overlap and their arithmetic sum is not an independent-test total. Historical R10 references to `61` and `401` remain historical and are not current SG-3 counts.
 
 9.4 Historical R6 Full and P4 logs contain SQL `ERROR` duplicate-key lines while their runner summaries report `0 failed, 0 error(s)`. The R7 supplement records `SQL_ERROR_ADJUDICATION=UNVERIFIED`. These logs are historical only and are not SG-3 execution evidence. Final regression acceptance requires a documented joint Owner/Executive Manager adjudication and new SG-3 raw runs; this draft does not declare the caveat resolved.
@@ -171,7 +176,7 @@ No change is authorized to `account_balance_confirmation/portal/templates/portal
 
 ## 11. Evidence Requirements & Proposed SG-3 N-08 Declarations
 
-11.1 The supplied N-08 is historical SG-1/SG-2 material and is not an SG-3 authorization. Before any SG-3 output is created, an SG-3 addendum must be appended to `docs/execute/CHANGE_SET_V3-COMMERCIAL-UX-001.md`, approved and hashed. The declarations below are **proposed for Architect review**, not existing N-08 entries and not authorization to create files.
+11.1 The supplied N-08 is historical SG-1/SG-2 material and is not an SG-3 authorization. Before any SG-3 output is created, an SG-3 addendum must be appended to `docs/execute/CHANGE_SET_V3-COMMERCIAL-UX-001.md`, approved and hashed. The declarations below are **proposed for Architect review**, not existing N-08 entries and not authorization to create files. The SG-3 addendum must not expand the approved file change set in Section 6 or authorize any path outside it. A-03 is strictly limited to append-only import lines for N-22 and N-23; no existing line may be changed, removed, reordered, or used to register another file.
 
 11.2 Proposed capture declarations under `docs/screenshots/` are:
 
@@ -197,7 +202,7 @@ Every capture must be appended to N-20 with file path, screen, language, viewpor
 | `docs/output/V3-COMMERCIAL-UX-001/SG-3/raw/G3.log` | Unmodified G3 raw output |
 | `docs/output/V3-COMMERCIAL-UX-001/SG-3/raw/REGRESSION.log` | Unmodified SG-3 regression raw output and count recomputation |
 | `docs/output/V3-COMMERCIAL-UX-001/SG-3/raw/LIVE_UX.log` | Live Odoo UX verification record |
-| `docs/output/V3-COMMERCIAL-UX-001/SG-3/SG3_COMPANY_IDENTITY_RECORD.md` | Authorized `res.company` source and asset provenance, without credentials |
+| `docs/output/V3-COMMERCIAL-UX-001/SG-3/SG3_COMPANY_IDENTITY_RECORD.md` | Authorized `res.company` source for `name`, `logo`, `street`, `city`, `country_id`, `vat`, `company_registry`, `phone`, and `email`, including empty-field omission and asset provenance, without credentials |
 | `docs/output/V3-COMMERCIAL-UX-001/SG-3/SG3_FEATURE_DISCLOSURE_MAP.md` | Internal claim/feature/disclosure/acceptance/test/evidence mapping |
 | `docs/output/V3-COMMERCIAL-UX-001/SG-3/CL09_INDEPENDENT_AUDIT.md` | Independent CL-09 audit report |
 | `docs/output/V3-COMMERCIAL-UX-001/SG-3/SG3_EVIDENCE_BUNDLE.md` | SG-3 internal evidence bundle |
@@ -243,10 +248,10 @@ Every capture must be appended to N-20 with file path, screen, language, viewpor
 
 14.1 Before final issuance and execution, the following must be completed:
 
-1. Architect review of this exact draft, including A-04/A-05 boundaries and exclusion of `portal_home.xml`.
+1. Architect review of this exact draft, including A-04/A-05 boundaries, exclusion of `portal_home.xml`, the proposed V3-T-PDF-07 correction, and the Section 3.3 company-field rules.
 2. Approval and hashing of the SG-3 N-08 addendum before any output creation.
 3. Executor implementation of N-22/N-23, exact commands and raw-output records after signature and directive.
-4. Authorized read-only verification of the `res.company` identity source and any declared local asset.
+4. Authorized read-only verification of the `res.company` identity source, the Section 3.3 field list and empty-field omission, and any declared local asset.
 5. Documented joint adjudication of the historical SQL caveat and completion of the governing Feature/Disclosure mapping without erasing historical `UNVERIFIED` items.
 6. CL-09 independent audit acceptance after execution evidence exists.
 7. Owner signature of the matching final version, SHA-256 recording and preservation, and a specific Executive Manager SG-3 directive.
@@ -267,7 +272,7 @@ These specifications define what the Executor must implement after authorization
 | V3-T-PDF-04 | Verify Matching/Not Matching text and visual marker and baseline matching behavior | Both states are explicit in text and visual marker; matching behavior is unchanged; historical SQL caveat is not treated as a pass |
 | V3-T-PDF-05 | Verify signature/stamp areas and token display | Signature and stamp areas are present and labelled in EN/AR; no full token appears |
 | V3-T-PDF-06 | Compare produced `amount_in_words` strings for the same record, language and currency | V3 and V2 strings are character-for-character identical; the text result is reported separately |
-| V3-T-PDF-07 | Perform visual template/layout comparison separately from text comparison | No overlap, clipping, broken wrapping or unintended layout difference; visual result is independent of V3-T-PDF-06 |
+| V3-T-PDF-07 | Verify content, data and direction stability and the absence of overlap with documented intended visual improvements | Produced content, data values and EN/AR direction remain stable; intended visual changes are documented separately; no overlap, clipping or broken wrapping occurs; visual identity with V2 is not required; result is independent of V3-T-PDF-06 |
 | V3-T-PDF-08 | Verify amount, currency and their visual representation | Amount and currency settings and representation are consistent; no accounting value changes |
 
 ### A.2 G3 — `tests/test_v3_portal_ux.py` — 6 tests
@@ -300,6 +305,7 @@ The required internal traceability shape is `Commercial Claim → Feature ID →
 |---|---|
 | `account_balance_confirmation/portal/templates/portal_home.xml` | Excluded from SG-3 and must remain byte-identical |
 | `account_balance_confirmation/controllers/portal.py` | Must remain byte-identical to baseline |
+| Portal routes, HTTP status codes, response bodies, tokens, permissions and shared data contract | Independent invariants; A-05 visual HTML changes must not alter them |
 | Balance computation, token lifecycle, partner permissions, document states and send/confirm/objection logic | No redesign or behavioral change |
 | V2 archive, manifests, checksums, captures and historical logs | Preserved unchanged |
 | V1 tests, frozen tests and assertions | No modification or weakening |
